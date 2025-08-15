@@ -15,11 +15,6 @@
       "dest": "/$1"
     }
   ],
-  "functions": {
-    "web/index.html": {
-      "maxDuration": 30
-    }
-  },
   "buildCommand": "bash build.sh",
   "outputDirectory": "web",
   "installCommand": "npm install"

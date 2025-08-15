@@ -1,0 +1,29 @@
+{
+  "name": "youtube-explode-dart-web",
+  "description": "YouTube video information web app built with Flutter",
+  "repository": "https://github.com/yourusername/youtube_explode_dart",
+  "logo": "https://raw.githubusercontent.com/yourusername/youtube_explode_dart/main/example/video_download_flutter/web/icons/Icon-192.png",
+  "keywords": ["youtube", "flutter", "web", "video", "download"],
+  "buildpacks": [
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-nodejs"
+    },
+    {
+      "url": "https://github.com/heroku/heroku-buildpack-python"
+    }
+  ],
+  "env": {
+    "NODE_ENV": {
+      "description": "Node.js environment",
+      "value": "production"
+    }
+  },
+  "formation": {
+    "web": {
+      "quantity": 1,
+      "size": "basic"
+    }
+  },
+  "addons": [],
+  "stack": "heroku-22"
+}

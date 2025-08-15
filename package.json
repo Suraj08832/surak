@@ -5,6 +5,8 @@
   "scripts": {
     "build": "bash build.sh",
     "vercel-build": "bash build.sh",
+    "heroku-postbuild": "bash heroku-build.sh",
+    "start": "cd web && python -m http.server $PORT",
     "dev": "cd example/video_download_flutter && flutter run -d chrome"
   },
   "keywords": [
@@ -18,5 +20,9 @@
   "license": "MIT",
   "engines": {
     "node": ">=16.0.0"
-  }
+  },
+  "cacheDirectories": [
+    "node_modules",
+    "example/video_download_flutter/.pub-cache"
+  ]
 }

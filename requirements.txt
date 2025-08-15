@@ -1,0 +1,2 @@
+# Python requirements for Heroku deployment
+# This file is needed for the Python HTTP server in Procfile

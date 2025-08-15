@@ -41,11 +41,15 @@ void main() async {
 }
 ```
 
-## Vercel Deployment
+## Deployment Options
+
+This project supports deployment to multiple platforms:
+
+### Vercel Deployment
 
 This project is configured for Vercel deployment with a web interface for YouTube video information retrieval.
 
-### Deployment Steps:
+#### Deployment Steps:
 
 1. **Fork or clone this repository**
 2. **Connect to Vercel:**
@@ -57,6 +61,37 @@ This project is configured for Vercel deployment with a web interface for YouTub
    - The `vercel.json` file is already configured
    - The `build.sh` script will handle Flutter web build
    - Your app will be deployed automatically
+
+### Heroku Deployment
+
+This project is also configured for Heroku deployment.
+
+#### Deployment Steps:
+
+1. **Install Heroku CLI:**
+   ```bash
+   # Windows: Download from heroku.com
+   # macOS: brew install heroku
+   # Ubuntu: sudo snap install heroku --classic
+   ```
+
+2. **Login and Deploy:**
+   ```bash
+   heroku login
+   heroku create your-app-name
+   heroku buildpacks:add heroku/nodejs
+   heroku buildpacks:add heroku/python
+   git push heroku main
+   heroku open
+   ```
+
+3. **Alternative GitHub Integration:**
+   - Connect your GitHub repository in Heroku dashboard
+   - Enable automatic deploys
+
+For detailed instructions, see:
+- [Vercel Deployment Guide](DEPLOYMENT.md)
+- [Heroku Deployment Guide](HEROKU_DEPLOYMENT.md)
 
 ### Web App Features:
 
@@ -88,7 +123,7 @@ flutter build web --release
 
 - The web version shows video information only (no direct downloads due to browser limitations)
 - For full download functionality, use the mobile app version
-- The web app is optimized for Vercel's serverless environment
+- The web app is optimized for serverless environments
 
 ## Examples
 
