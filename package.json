@@ -1,0 +1,22 @@
+{
+  "name": "youtube-explode-dart-web",
+  "version": "1.0.0",
+  "description": "YouTube video information web app built with Flutter",
+  "scripts": {
+    "build": "bash build.sh",
+    "vercel-build": "bash build.sh",
+    "dev": "cd example/video_download_flutter && flutter run -d chrome"
+  },
+  "keywords": [
+    "youtube",
+    "flutter",
+    "web",
+    "video",
+    "download"
+  ],
+  "author": "YouTube Explode Dart Team",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
